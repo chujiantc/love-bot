@@ -159,7 +159,7 @@ async def daily_afternoon_1520(context: ContextTypes.DEFAULT_TYPE):
     chat_id = load_chat_id()
     if chat_id:
         days = get_days_together()
-        msg = f"Ⓜ️𝒳🄿我做不到不闻不问，做不到一声不吭。我不想让时间冲淡一切，就让这个小小的空间，替我默默记录与见证（第 {days} 天）"
+        msg = f"感谢开头那场猝不及防的相遇，相知，相爱（第 {days} 天）"
         await context.bot.send_message(chat_id=chat_id, text=msg)
 
 # ----------------- 6. 对话框底部常驻菜单 (ReplyKeyboardMarkup) -----------------
